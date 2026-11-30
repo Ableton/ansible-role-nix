@@ -4,7 +4,7 @@
 #
 #    pip-compile --output-file=requirements-dev.txt requirements-dev.in
 #
-ansible-compat==26.11.0
+ansible-compat==26.11.1
     # via
     #   ansible-lint
     #   molecule
@@ -14,7 +14,7 @@ ansible-core==2.21.6
     #   ansible-compat
     #   ansible-lint
     #   molecule
-ansible-lint==26.11.0
+ansible-lint==26.11.1
     # via -r requirements-dev.in
 attrs==26.1.0
     # via
@@ -30,7 +30,7 @@ cffi==2.1.1
     # via
     #   ansible-lint
     #   cryptography
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
 click==8.5.1
     # via
@@ -48,7 +48,7 @@ docker==7.2.0
     # via molecule-plugins
 enrich==1.2.7
     # via molecule
-filelock==4.3.0
+filelock==4.3.2
     # via ansible-lint
 idna==3.20
     # via requests
@@ -69,7 +69,7 @@ markupsafe==3.0.4
     # via jinja2
 mdurl==0.1.2
     # via markdown-it-py
-molecule==26.11.0
+molecule==26.11.1
     # via
     #   -r requirements-dev.in
     #   molecule-plugins
@@ -77,7 +77,7 @@ molecule-plugins[docker]==26.11.0
     # via -r requirements-dev.in
 mypy-extensions==1.2.0
     # via black
-packaging==26.3
+packaging==26.4
     # via
     #   ansible-compat
     #   ansible-core
@@ -89,7 +89,7 @@ pathspec==1.1.1
     #   ansible-lint
     #   black
     #   yamllint
-platformdirs==4.14.8
+platformdirs==4.14.9
     # via black
 pluggy==1.7.0
     # via molecule
