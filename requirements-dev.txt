@@ -8,7 +8,7 @@ ansible-compat==26.11.1
     # via
     #   ansible-lint
     #   molecule
-ansible-core==2.21.6
+ansible-core==2.21.7
     # via
     #   -r requirements-dev.in
     #   ansible-compat
@@ -20,7 +20,7 @@ attrs==26.1.0
     # via
     #   jsonschema
     #   referencing
-black==26.10.1
+black==26.12.0
     # via ansible-lint
 bracex==3.2.4
     # via wcmatch
@@ -36,7 +36,7 @@ click==8.5.1
     # via
     #   black
     #   molecule
-cryptography==50.0.2
+cryptography==51.0.1
     # via
     #   ansible-core
     #   ansible-lint
@@ -48,9 +48,9 @@ docker==7.2.0
     # via molecule-plugins
 enrich==1.2.7
     # via molecule
-filelock==4.3.2
+filelock==4.3.3
     # via ansible-lint
-idna==3.20
+idna==3.21
     # via requests
 jinja2==3.1.6
     # via
@@ -69,7 +69,7 @@ markupsafe==3.0.4
     # via jinja2
 mdurl==0.1.2
     # via markdown-it-py
-molecule==26.11.1
+molecule==26.12.0
     # via
     #   -r requirements-dev.in
     #   molecule-plugins
@@ -139,7 +139,7 @@ urllib3==2.8.0
     # via
     #   docker
     #   requests
-wcmatch==12.0.4
+wcmatch==13.0
     # via
     #   ansible-lint
     #   molecule
